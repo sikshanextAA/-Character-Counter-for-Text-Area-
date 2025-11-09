@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Counter</title>
+    <!-- Link to Google Fonts for a nice, clean font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Link to our CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="counter-container">
+        <h2>Real-Time Character Counter</h2>
+        <p>Type in the box below. The counter will turn yellow as you approach the limit and red if you exceed it.</p>
+        
+        <textarea id="my-textarea" placeholder="Start typing here..."></textarea>
+        
+        <div class="counter-info">
+            <span id="current-count">0</span> / <span id="max-count">280</span>
+        </div>
+    </div>
+
+    <!-- The 'defer' attribute ensures the script runs after the HTML is parsed -->
+    <script src="script.js" defer></script>
+</body>
+</html>

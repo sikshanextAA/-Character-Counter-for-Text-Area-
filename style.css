@@ -1,0 +1,79 @@
+/* --- General Styles --- */
+body {
+    background-color: #1e1e2f;
+    color: #e0e0e0;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* --- The Main Container --- */
+.counter-container {
+    background-color: #2c2c3e;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+.counter-container h2 {
+    margin-top: 0;
+    color: #a3a3ff;
+}
+
+.counter-container p {
+    color: #a0a0b0;
+    margin-bottom: 20px;
+}
+
+/* --- The Text Area --- */
+#my-textarea {
+    width: 100%;
+    min-height: 150px;
+    padding: 15px;
+    border-radius: 8px;
+    border: 2px solid #4a4a68;
+    background-color: #1e1e2f;
+    color: #e0e0e0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    resize: vertical; /* Allow vertical resizing, but not horizontal */
+    box-sizing: border-box; /* Ensures padding is included in the width */
+    transition: border-color 0.3s ease;
+}
+
+/* Style for when the textarea is focused */
+#my-textarea:focus {
+    outline: none;
+    border-color: #6a5af9;
+}
+
+/* --- The Counter Display --- */
+.counter-info {
+    text-align: right;
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+    color: #a0a0b0;
+    transition: color 0.3s ease;
+}
+
+/* --- Visual Feedback Classes (controlled by JavaScript) --- */
+
+/* Warning state (approaching the limit) */
+.counter-info.warning {
+    color: #ffc107; /* Yellow */
+}
+
+/* Error state (exceeded the limit) */
+.counter-info.error {
+    color: #dc3545; /* Red */
+    font-weight: bold;
+}
